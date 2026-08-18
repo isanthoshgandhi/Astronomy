@@ -1,0 +1,28 @@
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background: #0a0a0f;
+  overflow: hidden;
+  font-family: system-ui, sans-serif;
+}
+
+#controls {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 10;
+  color: #eee;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  background: rgba(20, 20, 30, 0.7);
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+}
+
+#canvas-holder canvas {
+  display: block;
+}
