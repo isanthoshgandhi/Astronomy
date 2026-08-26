@@ -27,3 +27,20 @@
 - Images always treated as 2D input (Option A), no ML depth estimation in v1 — see viewer-ref.md
 - Edge-detection over brightness-threshold for image binarization — see viewer-ref.md
 **Next:** Decide joint-detection approach for image outlines (curvature tuning vs. pose-estimation ML) — not yet decided. Then commit source code to git (currently zero commits).
+
+## 2026-08-26 Session 2
+**Start:** (unrecorded)  **End:** ~current  **Duration:** ~20 min
+**Gap since last session:** 8 days
+**Domain:** viewer
+**What was done:**
+- Renamed GitHub repo `isanthoshgandhi/Astronomy` → `isanthoshgandhi/Science` (via `gh repo rename`)
+- Renamed local folder `D:\Claude\Astronomy` → `D:\Claude\Science` (PowerShell `Rename-Item`, after `mv` failed with a resource-busy error from Bash's cwd still being inside the folder)
+- Updated git remote URL to the new repo name
+- Updated `docs/context/pointers.md` repo-name references
+- Corrected stale "zero git commits" claims in `pointers.md` / `viewer.md` — repo actually has 2 commits on `main`, already pushed
+- Updated global memory files (`astronomy_dimension_viewer.md`, `MEMORY.md`) to point at the new name/path
+**Issues hit:**
+- `mv` failed with "Device or resource busy" because the Bash shell's working directory was inside the folder being renamed — fixed by `cd`-ing out first, then used PowerShell `Rename-Item` successfully
+**Decisions made:**
+- None (pure rename/housekeeping session, no product decisions)
+**Next:** Decide joint-detection approach for image outlines (curvature-bias tuning vs. pose-estimation ML) — carried over from session 1, still open

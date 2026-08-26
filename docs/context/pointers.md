@@ -1,18 +1,20 @@
-# Astronomy (Dimension Viewer) — Session Pointers
+# Science (Dimension Viewer) — Session Pointers
+
+> Repo renamed from "Astronomy" to "Science" on 2026-08-26 (GitHub + local folder). Root is now `D:\Claude\Science`.
 
 > Read this file FIRST on every session.
 > Pick your domain. Load ONLY the 2–3 files listed. Never load everything.
 
 ## QUICK RESUME
-Last session: 2026-08-18
-Gap since last session: N/A — first recorded session
-Where we left off: Built a working N-dimensional shape viewer (1D–4D) with image-outline extraction feeding the same rotate/extrude/project engine. Everything works end-to-end and is verified, but the repo has zero git commits — all code is untracked in the working directory.
-Next action: Decide joint-detection approach for image outlines (curvature-bias tuning vs. real pose-estimation ML), then commit the source code to git (currently nothing is committed).
+Last session: 2026-08-26
+Gap since last session: 8 days
+Where we left off: Session 2 was rename-only (GitHub repo + local folder + git remote, Astronomy → Science). No code changes. App itself is unchanged since session 1: working N-dimensional shape viewer (1D–4D) with image-outline extraction, verified end-to-end, source committed and pushed.
+Next action: Decide joint-detection approach for image outlines (curvature-bias tuning vs. real pose-estimation ML).
 
 ---
 
 ## Domain: viewer
-*The N-dimensional geometry viewer app — the actual product being built. Despite the repo/GitHub name "Astronomy," this is NOT an astronomy project; scope pivoted early in session 1.*
+*The N-dimensional geometry viewer app — the actual product being built. Despite the original repo/GitHub name "Astronomy," this was never an astronomy project; scope pivoted early in session 1, and the repo was renamed to "Science" to match.*
 
 Load:
 1. `docs/context/viewer.md` — resume state, next tasks

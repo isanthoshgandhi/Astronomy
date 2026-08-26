@@ -2,7 +2,6 @@
 
 ## Priority: Next
 - Decide joint-detection approach for image outlines: (a) tune Douglas-Peucker curvature bias [cheap, generic] vs (b) real pose-estimation ML model [human-figure-specific, new dependency] — user has not chosen yet
-- Commit source code to git — repo currently has zero commits, entire working tree untracked
 
 ## Domain: viewer
 - No automated tests exist — all verification has been manual (browser + console checks)

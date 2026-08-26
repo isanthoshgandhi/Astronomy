@@ -1,12 +1,15 @@
 # Viewer — Operational Context
 
 > Domain: viewer
-> Updated: 2026-08-18 (session 1 end)
+> Updated: 2026-08-26 (session 2 end)
 > Staleness threshold: 14 days
 
 ## RESUME FROM HERE
-Last session: 2026-08-18
+Last session: 2026-08-26
 What was done:
+- Renamed the repo: GitHub `isanthoshgandhi/Astronomy` → `isanthoshgandhi/Science`, local folder `D:\Claude\Astronomy` → `D:\Claude\Science`, git remote URL updated to match. No code changes.
+
+Previous session (2026-08-18):
 - Scoped and built an N-dimensional (1D–4D) geometry viewer from scratch: Vite + TypeScript + Three.js
 - Core engine (`ndim.ts`): rotation matrices for any axis-pair plane, N→N-1 projection (perspective/orthographic), N→N+1 extrusion (prism/Cartesian-product construction)
 - Renderer (`main.ts`): shape picker (0D–4D presets), dynamic rotation-plane picker per dimension, auto-rotate + manual angle slider, free camera orbit (OrbitControls), colored/labeled X/Y/Z/W axis reference lines, depth-based edge coloring (colors by the hidden w-coordinate before it's projected away)
@@ -14,7 +17,7 @@ What was done:
 - Direct dimension-jump buttons (1D/2D/3D/4D) for the custom image-derived shape, each computed fresh from the original 2D outline (not compounding extrusions)
 - View-angle metadata tag (Front/Side/Back/3-4/Top/Other) captured at upload time, shown in the shape label
 
-Current state: App is fully functional and manually verified end-to-end (type-checks clean, zero console errors through repeated test sequences). Dev server runs via `npm run dev` on port 5173. **Zero git commits exist — the entire working tree is untracked.**
+Current state: App is fully functional and manually verified end-to-end (type-checks clean, zero console errors through repeated test sequences). Dev server runs via `npm run dev` on port 5173. Source is committed (2 commits on `main`, pushed to `isanthoshgandhi/Science`).
 
 Open bugs: none currently open. (Earlier bug — image extraction producing garbage on real photos — was root-caused and fixed this session by switching to edge-detection.)
 
@@ -32,8 +35,6 @@ Working local dev build, no deployment, no git history, no tests, no CI.
 
 ## Next Tasks (in order)
 1. Decide joint-detection approach (see above) — waiting on user
-2. Commit the source code to git (currently nothing committed — flagged to user, not yet actioned)
-3. Push to GitHub (`isanthoshgandhi/Astronomy`, public repo, currently empty on remote)
 
 ## Known Issues / Open Questions
 - No automated tests exist (manual browser verification only)
